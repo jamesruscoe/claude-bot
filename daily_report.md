@@ -1,4 +1,4 @@
-# Daily report — 2026-12-01T03:30:50+00:00
+# Daily report — 2026-12-01T09:08:47+00:00
 
 Market: **equities** · judge: deterministic · paper only
 
@@ -6,16 +6,13 @@ Market: **equities** · judge: deterministic · paper only
 - **AMZN** long score 50 R:R 2.0 — skip/low/none
 - **NFLX** short score 50 R:R 2.0 — skip/low/none
 
-## Resolved this run (1)
-- APLD BREAKEVEN — 0.0R (sized)
-
 ## Ledger (running, sized R)
 - 0 open · 75 closed · win rate 23% · total +1.23R
 
 ## Rejections by reason (all-time)
-- no_setup: 1236
-- regime_blocked: 339
-- judge_skip: 157
+- no_setup: 1238
+- regime_blocked: 345
+- judge_skip: 159
 - levels_rejected_wide_stop: 84
 - conflicting_setups: 6
 

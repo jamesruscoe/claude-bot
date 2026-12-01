@@ -717,3 +717,4 @@
 2026-12-01 03:30:50,536 [INFO] v2.journal: lesson written: 20261201-033050-apld.md
 2026-12-01 03:30:50,536 [INFO] v2.pipeline: reflected on 1 resolved trade(s)
 2026-12-01 03:30:50,543 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
+2026-12-01 09:08:47,112 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
