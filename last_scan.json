@@ -1,5 +1,5 @@
 {
-  "scan_ts": "2026-12-01T09:07:45.426440+00:00",
+  "scan_ts": "2026-12-02T11:31:29.222359+00:00",
   "skipped": false,
   "llm": false,
   "market": "equities",
@@ -7,17 +7,37 @@
     {
       "symbol": "ARM",
       "candidate": false,
-      "reject_reason": "regime_blocked"
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "NVDA",
       "candidate": false,
-      "reject_reason": "regime_blocked"
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "TSLA",
-      "candidate": false,
-      "reject_reason": "no_setup"
+      "candidate": true,
+      "score": 50,
+      "direction": "long",
+      "setups": [
+        "bos_retest"
+      ],
+      "regime": "bullish",
+      "price": 424.46,
+      "atr": 18.99484,
+      "entry": 413.16,
+      "entry_low": 412.54026,
+      "entry_high": 413.77974,
+      "stop_loss": 403.04284,
+      "tp1": 433.39432,
+      "tp2": 443.51148,
+      "rr": 2.0,
+      "take": false,
+      "confidence": "low",
+      "size": "none",
+      "rationale": "skip \u2014 TSLA track record is negative (win rate 20%, avg +0.01R over 7 trades)",
+      "decided_by": "deterministic",
+      "pattern": "bos_retest"
     },
     {
       "symbol": "USOIL",
@@ -27,12 +47,12 @@
     {
       "symbol": "SMCI",
       "candidate": false,
-      "reject_reason": "regime_blocked"
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "APLD",
       "candidate": false,
-      "reject_reason": "regime_blocked"
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "AMZN",
@@ -42,15 +62,15 @@
       "setups": [
         "ob_retest"
       ],
-      "regime": "ranging",
-      "price": 258.74,
-      "atr": 10.23144,
+      "regime": "bullish",
+      "price": 262.48,
+      "atr": 10.34705,
       "entry": 256.865,
       "entry_low": 251.25,
       "entry_high": 262.48,
-      "stop_loss": 246.13428,
-      "tp1": 278.32644,
-      "tp2": 289.05716,
+      "stop_loss": 246.07647,
+      "tp1": 278.44206,
+      "tp2": 289.23059,
       "rr": 2.0,
       "take": false,
       "confidence": "low",
@@ -61,38 +81,18 @@
     },
     {
       "symbol": "NFLX",
-      "candidate": true,
-      "score": 50,
-      "direction": "short",
-      "setups": [
-        "bos_retest"
-      ],
-      "regime": "bearish",
-      "price": 61.58,
-      "atr": 1.99774,
-      "entry": 61.3922,
-      "entry_low": 61.30011,
-      "entry_high": 61.48429,
-      "stop_loss": 62.48316,
-      "tp1": 59.21028,
-      "tp2": 58.11932,
-      "rr": 2.0,
-      "take": false,
-      "confidence": "low",
-      "size": "none",
-      "rationale": "skip \u2014 NFLX track record is negative (win rate 20%, avg +0.05R over 6 trades)",
-      "decided_by": "deterministic",
-      "pattern": "bos_retest"
+      "candidate": false,
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "AMD",
       "candidate": false,
-      "reject_reason": "regime_blocked"
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "COIN",
       "candidate": false,
-      "reject_reason": "regime_blocked"
+      "reject_reason": "no_setup"
     }
   ],
   "opened": [],
@@ -104,8 +104,7 @@
     "total_r": 1.229
   },
   "rejections": {
-    "regime_blocked": 6,
-    "no_setup": 2,
+    "no_setup": 8,
     "judge_skip": 2
   }
 }
