@@ -513,3 +513,7 @@
 2026-12-01 10:04:17,771 [INFO] v2.datasource: data source: FX (yfinance), 9 pairs
 2026-12-01 10:04:22,658 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
 2026-12-01 10:04:22,891 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
+2026-12-02 16:55:39,834 [INFO] v2.datasource: data source: FX (yfinance), 9 pairs
+2026-12-02 16:55:45,531 [INFO] v2.pipeline: skip open NZDUSD=X — below calibrated FX_MIN_SCORE (50<85)
+2026-12-02 16:55:45,546 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
+2026-12-02 16:55:45,808 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
