@@ -1,18 +1,17 @@
-# Daily report — 2026-12-02T15:51:09+00:00
+# Daily report — 2026-12-03T15:34:46+00:00
 
 Market: **equities** · judge: deterministic · paper only
 
-## Candidates (2)
-- **TSLA** long score 50 R:R 2.0 — skip/low/none
+## Candidates (1)
 - **AMZN** long score 50 R:R 2.0 — skip/low/none
 
 ## Ledger (running, sized R)
 - 0 open · 75 closed · win rate 23% · total +1.23R
 
 ## Rejections by reason (all-time)
-- no_setup: 1254
-- regime_blocked: 345
-- judge_skip: 163
+- no_setup: 1260
+- regime_blocked: 348
+- judge_skip: 164
 - levels_rejected_wide_stop: 84
 - conflicting_setups: 6
 

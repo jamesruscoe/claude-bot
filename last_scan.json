@@ -1,5 +1,5 @@
 {
-  "scan_ts": "2026-12-02T15:50:08.001145+00:00",
+  "scan_ts": "2026-12-03T15:33:44.507749+00:00",
   "skipped": false,
   "llm": false,
   "market": "equities",
@@ -12,37 +12,17 @@
     {
       "symbol": "NVDA",
       "candidate": false,
-      "reject_reason": "no_setup"
+      "reject_reason": "regime_blocked"
     },
     {
       "symbol": "TSLA",
-      "candidate": true,
-      "score": 50,
-      "direction": "long",
-      "setups": [
-        "bos_retest"
-      ],
-      "regime": "bullish",
-      "price": 424.46,
-      "atr": 18.99484,
-      "entry": 413.16,
-      "entry_low": 412.54026,
-      "entry_high": 413.77974,
-      "stop_loss": 403.04284,
-      "tp1": 433.39432,
-      "tp2": 443.51148,
-      "rr": 2.0,
-      "take": false,
-      "confidence": "low",
-      "size": "none",
-      "rationale": "skip \u2014 TSLA track record is negative (win rate 20%, avg +0.01R over 7 trades)",
-      "decided_by": "deterministic",
-      "pattern": "bos_retest"
+      "candidate": false,
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "USOIL",
       "candidate": false,
-      "reject_reason": "no_setup"
+      "reject_reason": "regime_blocked"
     },
     {
       "symbol": "SMCI",
@@ -63,14 +43,14 @@
         "ob_retest"
       ],
       "regime": "bullish",
-      "price": 262.48,
-      "atr": 10.34705,
+      "price": 262.47,
+      "atr": 10.04435,
       "entry": 256.865,
       "entry_low": 251.25,
       "entry_high": 262.48,
-      "stop_loss": 246.07647,
-      "tp1": 278.44206,
-      "tp2": 289.23059,
+      "stop_loss": 246.22782,
+      "tp1": 278.13936,
+      "tp2": 288.77654,
       "rr": 2.0,
       "take": false,
       "confidence": "low",
@@ -92,7 +72,7 @@
     {
       "symbol": "COIN",
       "candidate": false,
-      "reject_reason": "no_setup"
+      "reject_reason": "regime_blocked"
     }
   ],
   "opened": [],
@@ -104,7 +84,8 @@
     "total_r": 1.229
   },
   "rejections": {
-    "no_setup": 8,
-    "judge_skip": 2
+    "no_setup": 6,
+    "regime_blocked": 3,
+    "judge_skip": 1
   }
 }
