@@ -1,5 +1,5 @@
 {
-  "scan_ts": "2026-12-03T20:20:42.726703+00:00",
+  "scan_ts": "2026-12-04T21:19:39.919985+00:00",
   "skipped": false,
   "llm": false,
   "market": "equities",
@@ -11,8 +11,28 @@
     },
     {
       "symbol": "NVDA",
-      "candidate": false,
-      "reject_reason": "regime_blocked"
+      "candidate": true,
+      "score": 50,
+      "direction": "short",
+      "setups": [
+        "ob_retest"
+      ],
+      "regime": "bearish",
+      "price": 150.57,
+      "atr": 11.36261,
+      "entry": 150.171,
+      "entry_low": 146.875,
+      "entry_high": 153.467,
+      "stop_loss": 159.1483,
+      "tp1": 132.2164,
+      "tp2": 123.2391,
+      "rr": 2.0,
+      "take": false,
+      "confidence": "low",
+      "size": "none",
+      "rationale": "skip \u2014 NVDA track record is negative (win rate 20%, avg -0.04R over 6 trades)",
+      "decided_by": "deterministic",
+      "pattern": "ob_retest"
     },
     {
       "symbol": "TSLA",
@@ -22,7 +42,7 @@
     {
       "symbol": "USOIL",
       "candidate": false,
-      "reject_reason": "regime_blocked"
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "SMCI",
@@ -43,14 +63,14 @@
         "ob_retest"
       ],
       "regime": "bullish",
-      "price": 262.47,
-      "atr": 10.04435,
+      "price": 258.78,
+      "atr": 9.8479,
       "entry": 256.865,
       "entry_low": 251.25,
       "entry_high": 262.48,
-      "stop_loss": 246.22782,
-      "tp1": 278.13936,
-      "tp2": 288.77654,
+      "stop_loss": 246.32605,
+      "tp1": 277.9429,
+      "tp2": 288.48185,
       "rr": 2.0,
       "take": false,
       "confidence": "low",
@@ -72,7 +92,7 @@
     {
       "symbol": "COIN",
       "candidate": false,
-      "reject_reason": "regime_blocked"
+      "reject_reason": "no_setup"
     }
   ],
   "opened": [],
@@ -84,8 +104,7 @@
     "total_r": 1.229
   },
   "rejections": {
-    "no_setup": 6,
-    "regime_blocked": 3,
-    "judge_skip": 1
+    "no_setup": 8,
+    "judge_skip": 2
   }
 }
