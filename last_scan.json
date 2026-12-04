@@ -1,5 +1,5 @@
 {
-  "scan_ts": "2026-12-03T21:04:44.053507+00:00",
+  "scan_ts": "2026-12-04T10:44:15.143463+00:00",
   "skipped": false,
   "llm": false,
   "market": "fx",
@@ -16,29 +16,8 @@
     },
     {
       "symbol": "USDJPY=X",
-      "candidate": true,
-      "score": 50,
-      "direction": "long",
-      "setups": [
-        "bos_retest"
-      ],
-      "regime": "bullish",
-      "price": 160.86301,
-      "atr": 0.90901,
-      "entry": 160.393,
-      "entry_low": 160.14243,
-      "entry_high": 160.62357,
-      "stop_loss": 159.68792,
-      "tp1": 161.80316,
-      "tp2": 162.50824,
-      "rr": 2.0,
-      "take": true,
-      "confidence": "low",
-      "size": "quarter",
-      "rationale": "score 50 (bos_retest); R:R 2.0; probation (0 decided) \u2014 tiny stake to learn",
-      "decided_by": "deterministic",
-      "pattern": "bos_retest",
-      "fx_blocked": "below calibrated FX_MIN_SCORE (50<85)"
+      "candidate": false,
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "USDCHF=X",
@@ -80,7 +59,6 @@
     "total_r": 0.012
   },
   "rejections": {
-    "no_setup": 8,
-    "below calibrated FX_MIN_SCORE (50<85)": 1
+    "no_setup": 9
   }
 }
