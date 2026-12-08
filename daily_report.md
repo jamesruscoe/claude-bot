@@ -1,18 +1,19 @@
-# Daily report — 2026-12-04T21:20:41+00:00
+# Daily report — 2026-12-08T02:46:05+00:00
 
 Market: **equities** · judge: deterministic · paper only
 
-## Candidates (2)
-- **NVDA** short score 50 R:R 2.0 — skip/low/none
-- **AMZN** long score 50 R:R 2.0 — skip/low/none
+## Candidates (3)
+- **AMZN** short score 50 R:R 2.0 — skip/low/none
+- **NFLX** short score 50 R:R 2.0 — skip/low/none
+- **COIN** short score 50 R:R 2.0 — skip/low/none
 
 ## Ledger (running, sized R)
 - 0 open · 75 closed · win rate 23% · total +1.23R
 
 ## Rejections by reason (all-time)
-- no_setup: 1274
-- regime_blocked: 351
-- judge_skip: 167
+- no_setup: 1280
+- regime_blocked: 352
+- judge_skip: 170
 - levels_rejected_wide_stop: 84
 - conflicting_setups: 6
 
