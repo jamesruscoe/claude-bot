@@ -1,5 +1,5 @@
 {
-  "scan_ts": "2026-12-08T23:53:35.748152+00:00",
+  "scan_ts": "2026-12-09T04:24:21.093453+00:00",
   "skipped": false,
   "llm": false,
   "market": "equities",
@@ -17,7 +17,7 @@
     {
       "symbol": "TSLA",
       "candidate": false,
-      "reject_reason": "regime_blocked"
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "USOIL",
@@ -36,53 +36,13 @@
     },
     {
       "symbol": "AMZN",
-      "candidate": true,
-      "score": 50,
-      "direction": "short",
-      "setups": [
-        "ob_retest"
-      ],
-      "regime": "ranging",
-      "price": 255.26,
-      "atr": 9.22651,
-      "entry": 257.035,
-      "entry_low": 251.11,
-      "entry_high": 262.96,
-      "stop_loss": 267.57325,
-      "tp1": 235.9585,
-      "tp2": 225.42025,
-      "rr": 2.0,
-      "take": false,
-      "confidence": "low",
-      "size": "none",
-      "rationale": "skip \u2014 AMZN track record is negative (win rate 20%, avg -0.25R over 5 trades)",
-      "decided_by": "deterministic",
-      "pattern": "ob_retest"
+      "candidate": false,
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "NFLX",
-      "candidate": true,
-      "score": 50,
-      "direction": "short",
-      "setups": [
-        "ob_retest"
-      ],
-      "regime": "bearish",
-      "price": 58.98,
-      "atr": 1.90609,
-      "entry": 59.31,
-      "entry_low": 58.72,
-      "entry_high": 59.9,
-      "stop_loss": 60.85305,
-      "tp1": 56.2239,
-      "tp2": 54.68085,
-      "rr": 2.0,
-      "take": false,
-      "confidence": "low",
-      "size": "none",
-      "rationale": "skip \u2014 NFLX track record is negative (win rate 20%, avg +0.05R over 6 trades)",
-      "decided_by": "deterministic",
-      "pattern": "ob_retest"
+      "candidate": false,
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "AMD",
@@ -91,28 +51,8 @@
     },
     {
       "symbol": "COIN",
-      "candidate": true,
-      "score": 50,
-      "direction": "short",
-      "setups": [
-        "bos_retest"
-      ],
-      "regime": "bearish",
-      "price": 98.55,
-      "atr": 8.52818,
-      "entry": 94.875,
-      "entry_low": 94.73269,
-      "entry_high": 95.01731,
-      "stop_loss": 99.2814,
-      "tp1": 86.0622,
-      "tp2": 81.6558,
-      "rr": 2.0,
-      "take": false,
-      "confidence": "low",
-      "size": "none",
-      "rationale": "skip \u2014 COIN track record is negative (win rate 0%, avg -0.21R over 6 trades)",
-      "decided_by": "deterministic",
-      "pattern": "bos_retest"
+      "candidate": false,
+      "reject_reason": "regime_blocked"
     }
   ],
   "opened": [],
@@ -124,8 +64,7 @@
     "total_r": 1.229
   },
   "rejections": {
-    "no_setup": 6,
-    "judge_skip": 3,
+    "no_setup": 9,
     "regime_blocked": 1
   }
 }
