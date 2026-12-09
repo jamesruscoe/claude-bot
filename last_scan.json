@@ -1,5 +1,5 @@
 {
-  "scan_ts": "2026-12-08T07:12:37.226939+00:00",
+  "scan_ts": "2026-12-09T05:59:09.803277+00:00",
   "skipped": false,
   "llm": false,
   "market": "fx",
@@ -26,8 +26,29 @@
     },
     {
       "symbol": "AUDUSD=X",
-      "candidate": false,
-      "reject_reason": "no_setup"
+      "candidate": true,
+      "score": 50,
+      "direction": "short",
+      "setups": [
+        "bos_retest"
+      ],
+      "regime": "bearish",
+      "price": 0.65898,
+      "atr": 0.00536,
+      "entry": 0.6592,
+      "entry_low": 0.65831,
+      "entry_high": 0.66029,
+      "stop_loss": 0.66297,
+      "tp1": 0.65166,
+      "tp2": 0.64789,
+      "rr": 2.0,
+      "take": true,
+      "confidence": "low",
+      "size": "quarter",
+      "rationale": "score 50 (bos_retest); R:R 2.0; probation (0 decided) \u2014 tiny stake to learn",
+      "decided_by": "deterministic",
+      "pattern": "bos_retest",
+      "fx_blocked": "below calibrated FX_MIN_SCORE (50<85)"
     },
     {
       "symbol": "USDCAD=X",
@@ -59,6 +80,7 @@
     "total_r": 0.012
   },
   "rejections": {
-    "no_setup": 9
+    "no_setup": 8,
+    "below calibrated FX_MIN_SCORE (50<85)": 1
   }
 }

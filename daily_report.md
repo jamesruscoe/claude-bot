@@ -1,17 +1,17 @@
-# Daily report — 2026-12-08T07:12:42+00:00
+# Daily report — 2026-12-09T05:59:14+00:00
 
 Market: **fx** · judge: deterministic · paper only
 
-## Candidates (0)
-- none today
+## Candidates (1)
+- **AUDUSD=X** short score 50 R:R 2.0 — TAKE/low/quarter · blocked: below calibrated FX_MIN_SCORE (50<85)
 
 ## Ledger (running, sized R)
 - 0 open · 2 closed · win rate n/a · total +0.01R
 
 ## Rejections by reason (all-time)
-- no_setup: 795
+- no_setup: 803
 - stale_feed: 99
-- below calibrated FX_MIN_SCORE (50<85): 64
+- below calibrated FX_MIN_SCORE (50<85): 65
 - regime_blocked: 21
 
 > Paper only. Live bid/ask via an OANDA practice account is a documented TODO (see ARCHITECTURE.md / PROGRESS.md) — fills here use yfinance mid + assumed spread.
