@@ -1,17 +1,17 @@
-# Daily report — 2026-12-09T04:25:23+00:00
+# Daily report — 2026-12-10T03:54:45+00:00
 
 Market: **equities** · judge: deterministic · paper only
 
-## Candidates (0)
-- none today
+## Candidates (1)
+- **AMD** short score 50 R:R 2.0 — skip/low/none
 
 ## Ledger (running, sized R)
 - 0 open · 75 closed · win rate 23% · total +1.23R
 
 ## Rejections by reason (all-time)
-- no_setup: 1301
+- no_setup: 1310
 - regime_blocked: 355
-- judge_skip: 176
+- judge_skip: 177
 - levels_rejected_wide_stop: 84
 - conflicting_setups: 6
 
