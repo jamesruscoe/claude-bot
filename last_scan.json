@@ -1,5 +1,5 @@
 {
-  "scan_ts": "2026-12-10T09:51:41.039895+00:00",
+  "scan_ts": "2026-12-11T11:00:23.511002+00:00",
   "skipped": false,
   "llm": false,
   "market": "fx",
@@ -32,7 +32,7 @@
     {
       "symbol": "USDCAD=X",
       "candidate": false,
-      "reject_reason": "regime_blocked"
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "NZDUSD=X",
@@ -47,7 +47,7 @@
     {
       "symbol": "EURJPY=X",
       "candidate": false,
-      "reject_reason": "no_setup"
+      "reject_reason": "regime_blocked"
     }
   ],
   "opened": [],

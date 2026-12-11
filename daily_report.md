@@ -1,4 +1,4 @@
-# Daily report — 2026-12-10T09:51:45+00:00
+# Daily report — 2026-12-11T11:00:28+00:00
 
 Market: **fx** · judge: deterministic · paper only
 
@@ -9,9 +9,9 @@ Market: **fx** · judge: deterministic · paper only
 - 0 open · 2 closed · win rate n/a · total +0.01R
 
 ## Rejections by reason (all-time)
-- no_setup: 811
+- no_setup: 819
 - stale_feed: 99
 - below calibrated FX_MIN_SCORE (50<85): 65
-- regime_blocked: 22
+- regime_blocked: 23
 
 > Paper only. Live bid/ask via an OANDA practice account is a documented TODO (see ARCHITECTURE.md / PROGRESS.md) — fills here use yfinance mid + assumed spread.
