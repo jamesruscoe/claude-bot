@@ -1,5 +1,5 @@
 {
-  "scan_ts": "2026-12-11T09:54:08.851333+00:00",
+  "scan_ts": "2026-12-15T10:30:33.231106+00:00",
   "skipped": false,
   "llm": false,
   "market": "equities",
@@ -7,7 +7,7 @@
     {
       "symbol": "ARM",
       "candidate": false,
-      "reject_reason": "regime_blocked"
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "NVDA",
@@ -16,28 +16,8 @@
     },
     {
       "symbol": "TSLA",
-      "candidate": true,
-      "score": 50,
-      "direction": "short",
-      "setups": [
-        "bos_retest"
-      ],
-      "regime": "bearish",
-      "price": 347.87,
-      "atr": 19.6745,
-      "entry": 357.64,
-      "entry_low": 357.10354,
-      "entry_high": 358.17646,
-      "stop_loss": 368.01371,
-      "tp1": 336.89258,
-      "tp2": 326.51887,
-      "rr": 2.0,
-      "take": false,
-      "confidence": "low",
-      "size": "none",
-      "rationale": "skip \u2014 TSLA track record is negative (win rate 20%, avg +0.01R over 7 trades)",
-      "decided_by": "deterministic",
-      "pattern": "bos_retest"
+      "candidate": false,
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "USOIL",
@@ -47,7 +27,7 @@
     {
       "symbol": "SMCI",
       "candidate": false,
-      "reject_reason": "regime_blocked"
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "APLD",
@@ -67,7 +47,7 @@
     {
       "symbol": "AMD",
       "candidate": false,
-      "reject_reason": "regime_blocked"
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "COIN",
@@ -84,8 +64,7 @@
     "total_r": 1.229
   },
   "rejections": {
-    "no_setup": 5,
-    "regime_blocked": 4,
-    "judge_skip": 1
+    "no_setup": 9,
+    "regime_blocked": 1
   }
 }
