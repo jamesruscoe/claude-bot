@@ -1,5 +1,5 @@
 {
-  "scan_ts": "2026-12-16T06:18:34.207042+00:00",
+  "scan_ts": "2026-12-16T09:00:53.922017+00:00",
   "skipped": false,
   "llm": false,
   "market": "equities",
@@ -67,9 +67,7 @@
       "size": "half",
       "rationale": "score 50 (bos_retest); R:R 2.0; decent record (50%)",
       "decided_by": "deterministic",
-      "pattern": "bos_retest",
-      "opened": true,
-      "pattern_confidence": "unproven (n=28 fwd)"
+      "pattern": "bos_retest"
     },
     {
       "symbol": "APLD",
@@ -137,35 +135,7 @@
       "reject_reason": "no_setup"
     }
   ],
-  "opened": [
-    {
-      "id": "1f9391b8-322f-468a-aac1-2879cd067bd5",
-      "signal_id": "89ec6610-35e0-49bc-89d5-5fb9341feba9",
-      "symbol": "SMCI",
-      "direction": "short",
-      "setups": "[\"bos_retest\"]",
-      "regime": "bearish",
-      "entry_price": 21.465,
-      "stop_loss": 22.45388,
-      "original_sl": 22.45388,
-      "tp1": 19.48724,
-      "tp2": 18.49836,
-      "tp1_hit": 0,
-      "tp1_hit_at": null,
-      "size": "half",
-      "size_mult": 0.5,
-      "lots": null,
-      "source": "forward",
-      "pattern": "bos_retest",
-      "opened_at": "2026-12-16T06:18:34.207042+00:00",
-      "closed_at": null,
-      "close_price": null,
-      "outcome": null,
-      "pnl_r": null,
-      "raw_r": null,
-      "journaled": 0
-    }
-  ],
+  "opened": [],
   "closed": [],
   "system_stats": {
     "total_closed": 75,
