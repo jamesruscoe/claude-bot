@@ -737,3 +737,5 @@
 2026-12-12 10:20:26,809 [INFO] v2.pipeline: market closed — 2026-12-12 is a weekend. Skipping scan.
 2026-12-15 10:31:35,272 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
 2026-12-15 14:52:14,618 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
+2026-12-16 06:19:35,798 [INFO] v2.store: trade opened: SMCI short @ 21.4650 (sl 22.4539 tp1 19.4872 tp2 18.4984) size=half x0.50
+2026-12-16 06:19:35,902 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md

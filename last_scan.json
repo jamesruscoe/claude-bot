@@ -1,13 +1,33 @@
 {
-  "scan_ts": "2026-12-15T14:51:12.419008+00:00",
+  "scan_ts": "2026-12-16T06:18:34.207042+00:00",
   "skipped": false,
   "llm": false,
   "market": "equities",
   "results": [
     {
       "symbol": "ARM",
-      "candidate": false,
-      "reject_reason": "no_setup"
+      "candidate": true,
+      "score": 50,
+      "direction": "short",
+      "setups": [
+        "ob_retest"
+      ],
+      "regime": "bearish",
+      "price": 156.44,
+      "atr": 13.49254,
+      "entry": 156.81,
+      "entry_low": 152.29,
+      "entry_high": 161.33,
+      "stop_loss": 168.07627,
+      "tp1": 134.27746,
+      "tp2": 123.01119,
+      "rr": 2.0,
+      "take": false,
+      "confidence": "low",
+      "size": "none",
+      "rationale": "skip \u2014 ARM track record is negative (win rate 0%, avg -0.21R over 6 trades)",
+      "decided_by": "deterministic",
+      "pattern": "ob_retest"
     },
     {
       "symbol": "NVDA",
@@ -26,8 +46,30 @@
     },
     {
       "symbol": "SMCI",
-      "candidate": false,
-      "reject_reason": "no_setup"
+      "candidate": true,
+      "score": 50,
+      "direction": "short",
+      "setups": [
+        "bos_retest"
+      ],
+      "regime": "bearish",
+      "price": 21.09,
+      "atr": 1.91336,
+      "entry": 21.465,
+      "entry_low": 21.4328,
+      "entry_high": 21.4972,
+      "stop_loss": 22.45388,
+      "tp1": 19.48724,
+      "tp2": 18.49836,
+      "rr": 2.0,
+      "take": true,
+      "confidence": "medium",
+      "size": "half",
+      "rationale": "score 50 (bos_retest); R:R 2.0; decent record (50%)",
+      "decided_by": "deterministic",
+      "pattern": "bos_retest",
+      "opened": true,
+      "pattern_confidence": "unproven (n=28 fwd)"
     },
     {
       "symbol": "APLD",
@@ -41,13 +83,53 @@
     },
     {
       "symbol": "NFLX",
-      "candidate": false,
-      "reject_reason": "regime_blocked"
+      "candidate": true,
+      "score": 50,
+      "direction": "short",
+      "setups": [
+        "ob_retest"
+      ],
+      "regime": "bearish",
+      "price": 58.57,
+      "atr": 2.09373,
+      "entry": 60.76,
+      "entry_low": 58.81,
+      "entry_high": 62.71,
+      "stop_loss": 63.75687,
+      "tp1": 54.76626,
+      "tp2": 51.76939,
+      "rr": 2.0,
+      "take": false,
+      "confidence": "low",
+      "size": "none",
+      "rationale": "skip \u2014 NFLX track record is negative (win rate 20%, avg +0.05R over 6 trades)",
+      "decided_by": "deterministic",
+      "pattern": "ob_retest"
     },
     {
       "symbol": "AMD",
-      "candidate": false,
-      "reject_reason": "no_setup"
+      "candidate": true,
+      "score": 50,
+      "direction": "short",
+      "setups": [
+        "ob_retest"
+      ],
+      "regime": "bearish",
+      "price": 415.79,
+      "atr": 35.61422,
+      "entry": 426.475,
+      "entry_low": 414.67,
+      "entry_high": 438.28,
+      "stop_loss": 456.08711,
+      "tp1": 367.25078,
+      "tp2": 337.63867,
+      "rr": 2.0,
+      "take": false,
+      "confidence": "low",
+      "size": "none",
+      "rationale": "skip \u2014 AMD track record is negative (win rate 20%, avg +0.02R over 8 trades)",
+      "decided_by": "deterministic",
+      "pattern": "ob_retest"
     },
     {
       "symbol": "COIN",
@@ -55,16 +137,44 @@
       "reject_reason": "no_setup"
     }
   ],
-  "opened": [],
+  "opened": [
+    {
+      "id": "1f9391b8-322f-468a-aac1-2879cd067bd5",
+      "signal_id": "89ec6610-35e0-49bc-89d5-5fb9341feba9",
+      "symbol": "SMCI",
+      "direction": "short",
+      "setups": "[\"bos_retest\"]",
+      "regime": "bearish",
+      "entry_price": 21.465,
+      "stop_loss": 22.45388,
+      "original_sl": 22.45388,
+      "tp1": 19.48724,
+      "tp2": 18.49836,
+      "tp1_hit": 0,
+      "tp1_hit_at": null,
+      "size": "half",
+      "size_mult": 0.5,
+      "lots": null,
+      "source": "forward",
+      "pattern": "bos_retest",
+      "opened_at": "2026-12-16T06:18:34.207042+00:00",
+      "closed_at": null,
+      "close_price": null,
+      "outcome": null,
+      "pnl_r": null,
+      "raw_r": null,
+      "journaled": 0
+    }
+  ],
   "closed": [],
   "system_stats": {
     "total_closed": 75,
-    "open": 0,
+    "open": 1,
     "win_rate": 0.22641509433962265,
     "total_r": 1.229
   },
   "rejections": {
-    "no_setup": 9,
-    "regime_blocked": 1
+    "no_setup": 6,
+    "judge_skip": 3
   }
 }
