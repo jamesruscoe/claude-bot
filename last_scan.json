@@ -1,5 +1,5 @@
 {
-  "scan_ts": "2026-12-17T18:11:43.334944+00:00",
+  "scan_ts": "2026-12-17T23:14:29.878612+00:00",
   "skipped": false,
   "llm": false,
   "market": "equities",
@@ -42,28 +42,27 @@
     {
       "symbol": "USOIL",
       "candidate": true,
-      "score": 100,
+      "score": 50,
       "direction": "short",
       "setups": [
-        "ob_retest",
         "bos_retest"
       ],
       "regime": "bearish",
-      "price": 80.77,
-      "atr": 3.33594,
-      "entry": 81.725,
-      "entry_low": 80.8,
-      "entry_high": 82.65,
-      "stop_loss": 84.31797,
-      "tp1": 76.53906,
-      "tp2": 73.94609,
+      "price": 80.57,
+      "atr": 3.26665,
+      "entry": 80.09,
+      "entry_low": 79.96987,
+      "entry_high": 80.21014,
+      "stop_loss": 81.84346,
+      "tp1": 76.58308,
+      "tp2": 74.82962,
       "rr": 2.0,
       "take": false,
       "confidence": "low",
       "size": "none",
       "rationale": "skip \u2014 USOIL track record is negative (win rate 0%, avg -0.11R over 9 trades)",
       "decided_by": "deterministic",
-      "pattern": "ob_retest"
+      "pattern": "bos_retest"
     },
     {
       "symbol": "SMCI",
