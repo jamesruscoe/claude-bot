@@ -1,13 +1,34 @@
 {
-  "scan_ts": "2026-12-17T01:51:55.957299+00:00",
+  "scan_ts": "2026-12-18T00:52:53.646403+00:00",
   "skipped": false,
   "llm": false,
   "market": "fx",
   "results": [
     {
       "symbol": "EURUSD=X",
-      "candidate": false,
-      "reject_reason": "no_setup"
+      "candidate": true,
+      "score": 50,
+      "direction": "short",
+      "setups": [
+        "ob_retest"
+      ],
+      "regime": "bearish",
+      "price": 1.07319,
+      "atr": 0.00735,
+      "entry": 1.07429,
+      "entry_low": 1.07226,
+      "entry_high": 1.07643,
+      "stop_loss": 1.08011,
+      "tp1": 1.06265,
+      "tp2": 1.05683,
+      "rr": 2.0,
+      "take": true,
+      "confidence": "low",
+      "size": "quarter",
+      "rationale": "score 50 (ob_retest); R:R 2.0; probation (0 decided) \u2014 tiny stake to learn",
+      "decided_by": "deterministic",
+      "pattern": "ob_retest",
+      "fx_blocked": "below calibrated FX_MIN_SCORE (50<85)"
     },
     {
       "symbol": "GBPUSD=X",
@@ -26,8 +47,29 @@
     },
     {
       "symbol": "AUDUSD=X",
-      "candidate": false,
-      "reject_reason": "no_setup"
+      "candidate": true,
+      "score": 50,
+      "direction": "short",
+      "setups": [
+        "bos_retest"
+      ],
+      "regime": "bearish",
+      "price": 0.64537,
+      "atr": 0.00635,
+      "entry": 0.64071,
+      "entry_low": 0.63985,
+      "entry_high": 0.64177,
+      "stop_loss": 0.64495,
+      "tp1": 0.63223,
+      "tp2": 0.62799,
+      "rr": 2.0,
+      "take": true,
+      "confidence": "low",
+      "size": "quarter",
+      "rationale": "score 50 (bos_retest); R:R 2.0; probation (0 decided) \u2014 tiny stake to learn",
+      "decided_by": "deterministic",
+      "pattern": "bos_retest",
+      "fx_blocked": "below calibrated FX_MIN_SCORE (50<85)"
     },
     {
       "symbol": "USDCAD=X",
@@ -36,18 +78,60 @@
     },
     {
       "symbol": "NZDUSD=X",
-      "candidate": false,
-      "reject_reason": "no_setup"
+      "candidate": true,
+      "score": 50,
+      "direction": "short",
+      "setups": [
+        "ob_retest"
+      ],
+      "regime": "bearish",
+      "price": 0.53513,
+      "atr": 0.00483,
+      "entry": 0.53516,
+      "entry_low": 0.53405,
+      "entry_high": 0.53655,
+      "stop_loss": 0.53896,
+      "tp1": 0.52756,
+      "tp2": 0.52376,
+      "rr": 2.0,
+      "take": true,
+      "confidence": "low",
+      "size": "quarter",
+      "rationale": "score 50 (ob_retest); R:R 2.0; probation (0 decided) \u2014 tiny stake to learn",
+      "decided_by": "deterministic",
+      "pattern": "ob_retest",
+      "fx_blocked": "below calibrated FX_MIN_SCORE (50<85)"
     },
     {
       "symbol": "EURGBP=X",
       "candidate": false,
-      "reject_reason": "regime_blocked"
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "EURJPY=X",
-      "candidate": false,
-      "reject_reason": "no_setup"
+      "candidate": true,
+      "score": 50,
+      "direction": "short",
+      "setups": [
+        "bos_retest"
+      ],
+      "regime": "bearish",
+      "price": 173.194,
+      "atr": 1.04408,
+      "entry": 173.271,
+      "entry_low": 173.02907,
+      "entry_high": 173.54893,
+      "stop_loss": 174.07097,
+      "tp1": 171.67106,
+      "tp2": 170.87109,
+      "rr": 2.0,
+      "take": true,
+      "confidence": "low",
+      "size": "quarter",
+      "rationale": "score 50 (bos_retest); R:R 2.0; probation (0 decided) \u2014 tiny stake to learn",
+      "decided_by": "deterministic",
+      "pattern": "bos_retest",
+      "fx_blocked": "below calibrated FX_MIN_SCORE (50<85)"
     }
   ],
   "opened": [],
@@ -59,7 +143,7 @@
     "total_r": 0.012
   },
   "rejections": {
-    "no_setup": 8,
-    "regime_blocked": 1
+    "no_setup": 5,
+    "below calibrated FX_MIN_SCORE (50<85)": 4
   }
 }
