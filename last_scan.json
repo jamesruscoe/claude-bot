@@ -1,5 +1,5 @@
 {
-  "scan_ts": "2026-12-18T17:57:50.414266+00:00",
+  "scan_ts": "2026-12-18T23:18:47.806647+00:00",
   "skipped": false,
   "llm": false,
   "market": "equities",
@@ -72,9 +72,7 @@
       "size": "full",
       "rationale": "score 50 (bos_retest); R:R 2.0; strong record (60%, +0.19R)",
       "decided_by": "deterministic",
-      "pattern": "bos_retest",
-      "opened": true,
-      "pattern_confidence": "unproven (n=28 fwd)"
+      "pattern": "bos_retest"
     },
     {
       "symbol": "AMZN",
@@ -137,64 +135,8 @@
       "pattern": "bos_retest"
     }
   ],
-  "opened": [
-    {
-      "id": "780d7028-b801-480e-afcb-f250de1ee915",
-      "signal_id": "54599239-74ba-409d-87fd-90b16c0ff484",
-      "symbol": "APLD",
-      "direction": "short",
-      "setups": "[\"bos_retest\"]",
-      "regime": "bearish",
-      "entry_price": 11.31,
-      "stop_loss": 12.05088,
-      "original_sl": 12.05088,
-      "tp1": 9.82824,
-      "tp2": 9.08736,
-      "tp1_hit": 0,
-      "tp1_hit_at": null,
-      "size": "full",
-      "size_mult": 1.0,
-      "lots": null,
-      "source": "forward",
-      "pattern": "bos_retest",
-      "opened_at": "2026-12-18T17:57:50.414266+00:00",
-      "closed_at": null,
-      "close_price": null,
-      "outcome": null,
-      "pnl_r": null,
-      "raw_r": null,
-      "journaled": 0
-    }
-  ],
-  "closed": [
-    {
-      "id": "1f9391b8-322f-468a-aac1-2879cd067bd5",
-      "signal_id": "89ec6610-35e0-49bc-89d5-5fb9341feba9",
-      "symbol": "SMCI",
-      "direction": "short",
-      "setups": "[\"bos_retest\"]",
-      "regime": "bearish",
-      "entry_price": 21.465,
-      "stop_loss": 22.45388,
-      "original_sl": 22.45388,
-      "tp1": 19.48724,
-      "tp2": 18.49836,
-      "tp1_hit": 0,
-      "tp1_hit_at": null,
-      "opened_at": "2026-12-16T06:18:34.207042+00:00",
-      "closed_at": "2026-12-18T17:58:52.602717+00:00",
-      "close_price": 22.45388,
-      "outcome": "LOSS",
-      "pnl_r": -0.5,
-      "journaled": 0,
-      "size": "half",
-      "size_mult": 0.5,
-      "lots": null,
-      "raw_r": -1.0,
-      "source": "forward",
-      "pattern": "bos_retest"
-    }
-  ],
+  "opened": [],
+  "closed": [],
   "system_stats": {
     "total_closed": 76,
     "open": 1,

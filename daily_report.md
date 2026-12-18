@@ -1,26 +1,20 @@
-# Daily report — 2026-12-18T17:58:52+00:00
+# Daily report — 2026-12-18T23:19:49+00:00
 
 Market: **equities** · judge: deterministic · paper only
 
 ## Candidates (4)
-- **APLD** short score 50 R:R 2.0 — TAKE/high/full ← opened
+- **APLD** short score 50 R:R 2.0 — TAKE/high/full
 - **NVDA** short score 50 R:R 2.0 — skip/low/none
 - **NFLX** short score 50 R:R 2.0 — skip/low/none
 - **COIN** short score 50 R:R 2.0 — skip/low/none
-
-## Opened this run (1)
-- APLD short @ 11.31 (sl 12.05088 tp1 9.82824 tp2 9.08736, size full)
-
-## Resolved this run (1)
-- SMCI LOSS — -0.5R (sized)
 
 ## Ledger (running, sized R)
 - 1 open · 76 closed · win rate 22% · total +0.73R
 
 ## Rejections by reason (all-time)
-- no_setup: 1387
+- no_setup: 1393
 - regime_blocked: 367
-- judge_skip: 201
+- judge_skip: 204
 - levels_rejected_wide_stop: 84
 - conflicting_setups: 6
 
