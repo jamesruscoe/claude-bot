@@ -1,5 +1,5 @@
 {
-  "scan_ts": "2026-12-17T23:14:29.878612+00:00",
+  "scan_ts": "2026-12-18T17:57:50.414266+00:00",
   "skipped": false,
   "llm": false,
   "market": "equities",
@@ -15,32 +15,42 @@
       "score": 50,
       "direction": "short",
       "setups": [
-        "ob_retest"
+        "bos_retest"
       ],
       "regime": "bearish",
-      "price": 123.28,
-      "atr": 9.19962,
-      "entry": 126.4,
-      "entry_low": 123.88,
-      "entry_high": 128.92,
-      "stop_loss": 133.51981,
-      "tp1": 112.16038,
-      "tp2": 105.04057,
+      "price": 137.77,
+      "atr": 9.62679,
+      "entry": 124.5,
+      "entry_low": 124.31325,
+      "entry_high": 124.68675,
+      "stop_loss": 129.50014,
+      "tp1": 114.49972,
+      "tp2": 109.49958,
       "rr": 2.0,
       "take": false,
       "confidence": "low",
       "size": "none",
       "rationale": "skip \u2014 NVDA track record is negative (win rate 20%, avg -0.04R over 6 trades)",
       "decided_by": "deterministic",
-      "pattern": "ob_retest"
+      "pattern": "bos_retest"
     },
     {
       "symbol": "TSLA",
       "candidate": false,
-      "reject_reason": "regime_blocked"
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "USOIL",
+      "candidate": false,
+      "reject_reason": "no_setup"
+    },
+    {
+      "symbol": "SMCI",
+      "candidate": false,
+      "reject_reason": "no_setup"
+    },
+    {
+      "symbol": "APLD",
       "candidate": true,
       "score": 50,
       "direction": "short",
@@ -48,51 +58,23 @@
         "bos_retest"
       ],
       "regime": "bearish",
-      "price": 80.57,
-      "atr": 3.26665,
-      "entry": 80.09,
-      "entry_low": 79.96987,
-      "entry_high": 80.21014,
-      "stop_loss": 81.84346,
-      "tp1": 76.58308,
-      "tp2": 74.82962,
-      "rr": 2.0,
-      "take": false,
-      "confidence": "low",
-      "size": "none",
-      "rationale": "skip \u2014 USOIL track record is negative (win rate 0%, avg -0.11R over 9 trades)",
-      "decided_by": "deterministic",
-      "pattern": "bos_retest"
-    },
-    {
-      "symbol": "SMCI",
-      "candidate": true,
-      "score": 50,
-      "direction": "short",
-      "setups": [
-        "ob_retest"
-      ],
-      "regime": "bearish",
-      "price": 23.04,
-      "atr": 1.92526,
-      "entry": 23.335,
-      "entry_low": 22.61,
-      "entry_high": 24.06,
-      "stop_loss": 25.02263,
-      "tp1": 19.95974,
-      "tp2": 18.27211,
+      "price": 11.58,
+      "atr": 1.44783,
+      "entry": 11.31,
+      "entry_low": 11.29304,
+      "entry_high": 11.32697,
+      "stop_loss": 12.05088,
+      "tp1": 9.82824,
+      "tp2": 9.08736,
       "rr": 2.0,
       "take": true,
-      "confidence": "medium",
-      "size": "half",
-      "rationale": "score 50 (ob_retest); R:R 2.0; decent record (50%)",
+      "confidence": "high",
+      "size": "full",
+      "rationale": "score 50 (bos_retest); R:R 2.0; strong record (60%, +0.19R)",
       "decided_by": "deterministic",
-      "pattern": "ob_retest"
-    },
-    {
-      "symbol": "APLD",
-      "candidate": false,
-      "reject_reason": "no_setup"
+      "pattern": "bos_retest",
+      "opened": true,
+      "pattern_confidence": "unproven (n=28 fwd)"
     },
     {
       "symbol": "AMZN",
@@ -108,14 +90,14 @@
         "ob_retest"
       ],
       "regime": "bearish",
-      "price": 59.6,
-      "atr": 2.03918,
+      "price": 60.48,
+      "atr": 1.99781,
       "entry": 60.76,
       "entry_low": 58.81,
       "entry_high": 62.71,
-      "stop_loss": 63.72959,
-      "tp1": 54.82082,
-      "tp2": 51.85123,
+      "stop_loss": 63.70891,
+      "tp1": 54.86218,
+      "tp2": 51.91327,
       "rr": 2.0,
       "take": false,
       "confidence": "low",
@@ -131,21 +113,96 @@
     },
     {
       "symbol": "COIN",
-      "candidate": false,
-      "reject_reason": "no_setup"
+      "candidate": true,
+      "score": 50,
+      "direction": "short",
+      "setups": [
+        "bos_retest"
+      ],
+      "regime": "bearish",
+      "price": 92.87,
+      "atr": 7.65001,
+      "entry": 90.32,
+      "entry_low": 90.18452,
+      "entry_high": 90.45548,
+      "stop_loss": 94.28049,
+      "tp1": 82.39902,
+      "tp2": 78.43853,
+      "rr": 2.0,
+      "take": false,
+      "confidence": "low",
+      "size": "none",
+      "rationale": "skip \u2014 COIN track record is negative (win rate 0%, avg -0.21R over 6 trades)",
+      "decided_by": "deterministic",
+      "pattern": "bos_retest"
     }
   ],
-  "opened": [],
-  "closed": [],
+  "opened": [
+    {
+      "id": "780d7028-b801-480e-afcb-f250de1ee915",
+      "signal_id": "54599239-74ba-409d-87fd-90b16c0ff484",
+      "symbol": "APLD",
+      "direction": "short",
+      "setups": "[\"bos_retest\"]",
+      "regime": "bearish",
+      "entry_price": 11.31,
+      "stop_loss": 12.05088,
+      "original_sl": 12.05088,
+      "tp1": 9.82824,
+      "tp2": 9.08736,
+      "tp1_hit": 0,
+      "tp1_hit_at": null,
+      "size": "full",
+      "size_mult": 1.0,
+      "lots": null,
+      "source": "forward",
+      "pattern": "bos_retest",
+      "opened_at": "2026-12-18T17:57:50.414266+00:00",
+      "closed_at": null,
+      "close_price": null,
+      "outcome": null,
+      "pnl_r": null,
+      "raw_r": null,
+      "journaled": 0
+    }
+  ],
+  "closed": [
+    {
+      "id": "1f9391b8-322f-468a-aac1-2879cd067bd5",
+      "signal_id": "89ec6610-35e0-49bc-89d5-5fb9341feba9",
+      "symbol": "SMCI",
+      "direction": "short",
+      "setups": "[\"bos_retest\"]",
+      "regime": "bearish",
+      "entry_price": 21.465,
+      "stop_loss": 22.45388,
+      "original_sl": 22.45388,
+      "tp1": 19.48724,
+      "tp2": 18.49836,
+      "tp1_hit": 0,
+      "tp1_hit_at": null,
+      "opened_at": "2026-12-16T06:18:34.207042+00:00",
+      "closed_at": "2026-12-18T17:58:52.602717+00:00",
+      "close_price": 22.45388,
+      "outcome": "LOSS",
+      "pnl_r": -0.5,
+      "journaled": 0,
+      "size": "half",
+      "size_mult": 0.5,
+      "lots": null,
+      "raw_r": -1.0,
+      "source": "forward",
+      "pattern": "bos_retest"
+    }
+  ],
   "system_stats": {
-    "total_closed": 75,
+    "total_closed": 76,
     "open": 1,
-    "win_rate": 0.22641509433962265,
-    "total_r": 1.229
+    "win_rate": 0.2222222222222222,
+    "total_r": 0.729
   },
   "rejections": {
-    "no_setup": 5,
-    "judge_skip": 3,
-    "regime_blocked": 1
+    "no_setup": 6,
+    "judge_skip": 3
   }
 }

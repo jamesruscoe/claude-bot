@@ -749,3 +749,8 @@
 2026-12-17 18:12:44,804 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
 2026-12-17 23:15:32,080 [INFO] v2.pipeline: skip open SMCI short — already in an open position
 2026-12-17 23:15:32,104 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
+2026-12-18 17:58:52,503 [INFO] v2.store: trade opened: APLD short @ 11.3100 (sl 12.0509 tp1 9.8282 tp2 9.0874) size=full x1.00
+2026-12-18 17:58:52,603 [INFO] v2.store: trade closed: SMCI short -> LOSS @ 22.4539 (-0.50R sized, -1.00R raw)
+2026-12-18 17:58:52,604 [INFO] v2.journal: journal entry written: 2026-12-18-smci-short-1f9391b8.md
+2026-12-18 17:58:52,606 [INFO] v2.pipeline: reflected on 1 resolved trade(s)
+2026-12-18 17:58:52,612 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
