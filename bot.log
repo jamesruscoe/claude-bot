@@ -560,3 +560,6 @@
 2026-12-18 00:52:58,948 [INFO] v2.pipeline: skip open EURJPY=X — below calibrated FX_MIN_SCORE (50<85)
 2026-12-18 00:52:58,954 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
 2026-12-18 00:52:59,270 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
+2026-12-19 00:47:52,112 [INFO] v2.datasource: data source: FX (yfinance), 9 pairs
+2026-12-19 00:47:52,112 [INFO] v2.pipeline: market closed — 2026-12-19 is a weekend. Skipping scan.
+2026-12-19 00:47:52,242 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
