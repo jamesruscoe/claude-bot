@@ -1,38 +1,38 @@
 {
-  "scan_ts": "2026-12-18T23:18:47.806647+00:00",
+  "scan_ts": "2026-12-21T21:25:37.063996+00:00",
   "skipped": false,
   "llm": false,
   "market": "equities",
   "results": [
     {
       "symbol": "ARM",
-      "candidate": false,
-      "reject_reason": "no_setup"
-    },
-    {
-      "symbol": "NVDA",
       "candidate": true,
       "score": 50,
-      "direction": "short",
+      "direction": "long",
       "setups": [
         "bos_retest"
       ],
       "regime": "bearish",
-      "price": 137.77,
-      "atr": 9.62679,
-      "entry": 124.5,
-      "entry_low": 124.31325,
-      "entry_high": 124.68675,
-      "stop_loss": 129.50014,
-      "tp1": 114.49972,
-      "tp2": 109.49958,
+      "price": 195.25,
+      "atr": 13.97174,
+      "entry": 191.65,
+      "entry_low": 191.36253,
+      "entry_high": 191.93748,
+      "stop_loss": 184.37665,
+      "tp1": 206.1967,
+      "tp2": 213.47005,
       "rr": 2.0,
       "take": false,
       "confidence": "low",
       "size": "none",
-      "rationale": "skip \u2014 NVDA track record is negative (win rate 20%, avg -0.04R over 6 trades)",
+      "rationale": "skip \u2014 ARM track record is negative (win rate 0%, avg -0.21R over 6 trades)",
       "decided_by": "deterministic",
       "pattern": "bos_retest"
+    },
+    {
+      "symbol": "NVDA",
+      "candidate": false,
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "TSLA",
@@ -51,88 +51,68 @@
     },
     {
       "symbol": "APLD",
-      "candidate": true,
-      "score": 50,
-      "direction": "short",
-      "setups": [
-        "bos_retest"
-      ],
-      "regime": "bearish",
-      "price": 11.58,
-      "atr": 1.44783,
-      "entry": 11.31,
-      "entry_low": 11.29304,
-      "entry_high": 11.32697,
-      "stop_loss": 12.05088,
-      "tp1": 9.82824,
-      "tp2": 9.08736,
-      "rr": 2.0,
-      "take": true,
-      "confidence": "high",
-      "size": "full",
-      "rationale": "score 50 (bos_retest); R:R 2.0; strong record (60%, +0.19R)",
-      "decided_by": "deterministic",
-      "pattern": "bos_retest"
-    },
-    {
-      "symbol": "AMZN",
       "candidate": false,
       "reject_reason": "no_setup"
     },
     {
-      "symbol": "NFLX",
+      "symbol": "AMZN",
       "candidate": true,
       "score": 50,
-      "direction": "short",
+      "direction": "long",
       "setups": [
         "ob_retest"
       ],
-      "regime": "bearish",
-      "price": 60.48,
-      "atr": 1.99781,
-      "entry": 60.76,
-      "entry_low": 58.81,
-      "entry_high": 62.71,
-      "stop_loss": 63.70891,
-      "tp1": 54.86218,
-      "tp2": 51.91327,
+      "regime": "bullish",
+      "price": 264.38,
+      "atr": 8.40591,
+      "entry": 255.17,
+      "entry_low": 250.82,
+      "entry_high": 259.52,
+      "stop_loss": 246.61705,
+      "tp1": 272.2759,
+      "tp2": 280.82885,
       "rr": 2.0,
       "take": false,
       "confidence": "low",
       "size": "none",
-      "rationale": "skip \u2014 NFLX track record is negative (win rate 20%, avg +0.05R over 6 trades)",
+      "rationale": "skip \u2014 AMZN track record is negative (win rate 20%, avg -0.25R over 5 trades)",
       "decided_by": "deterministic",
       "pattern": "ob_retest"
     },
     {
-      "symbol": "AMD",
+      "symbol": "NFLX",
       "candidate": false,
       "reject_reason": "no_setup"
     },
     {
-      "symbol": "COIN",
+      "symbol": "AMD",
       "candidate": true,
       "score": 50,
-      "direction": "short",
+      "direction": "long",
       "setups": [
         "bos_retest"
       ],
       "regime": "bearish",
-      "price": 92.87,
-      "atr": 7.65001,
-      "entry": 90.32,
-      "entry_low": 90.18452,
-      "entry_high": 90.45548,
-      "stop_loss": 94.28049,
-      "tp1": 82.39902,
-      "tp2": 78.43853,
+      "price": 512.84,
+      "atr": 36.65157,
+      "entry": 492.77,
+      "entry_low": 492.03084,
+      "entry_high": 493.50916,
+      "stop_loss": 473.70506,
+      "tp1": 530.89988,
+      "tp2": 549.96482,
       "rr": 2.0,
       "take": false,
       "confidence": "low",
       "size": "none",
-      "rationale": "skip \u2014 COIN track record is negative (win rate 0%, avg -0.21R over 6 trades)",
+      "rationale": "skip \u2014 AMD track record is negative (win rate 20%, avg +0.02R over 8 trades)",
       "decided_by": "deterministic",
       "pattern": "bos_retest"
+    },
+    {
+      "symbol": "COIN",
+      "candidate": false,
+      "reject_reason": "no_setup"
     }
   ],
   "opened": [],
@@ -144,7 +124,7 @@
     "total_r": 0.729
   },
   "rejections": {
-    "no_setup": 6,
+    "no_setup": 7,
     "judge_skip": 3
   }
 }
