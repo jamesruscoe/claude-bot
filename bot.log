@@ -563,3 +563,6 @@
 2026-12-19 00:47:52,112 [INFO] v2.datasource: data source: FX (yfinance), 9 pairs
 2026-12-19 00:47:52,112 [INFO] v2.pipeline: market closed — 2026-12-19 is a weekend. Skipping scan.
 2026-12-19 00:47:52,242 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
+2026-12-22 02:47:45,015 [INFO] v2.datasource: data source: FX (yfinance), 9 pairs
+2026-12-22 02:47:49,661 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
+2026-12-22 02:47:49,862 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
