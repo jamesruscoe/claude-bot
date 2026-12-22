@@ -1,18 +1,19 @@
-# Daily report — 2026-12-21T21:26:38+00:00
+# Daily report — 2026-12-22T01:56:17+00:00
 
 Market: **equities** · judge: deterministic · paper only
 
-## Candidates (3)
-- **ARM** long score 50 R:R 2.0 — skip/low/none
-- **AMZN** long score 50 R:R 2.0 — skip/low/none
-- **AMD** long score 50 R:R 2.0 — skip/low/none
+## Candidates (0)
+- none today
+
+## Resolved this run (1)
+- APLD LOSS — -1.0R (sized)
 
 ## Ledger (running, sized R)
-- 1 open · 76 closed · win rate 22% · total +0.73R
+- 0 open · 77 closed · win rate 22% · total -0.27R
 
 ## Rejections by reason (all-time)
-- no_setup: 1400
-- regime_blocked: 367
+- no_setup: 1409
+- regime_blocked: 368
 - judge_skip: 207
 - levels_rejected_wide_stop: 84
 - conflicting_setups: 6
