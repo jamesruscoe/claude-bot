@@ -1,5 +1,5 @@
 {
-  "scan_ts": "2026-12-23T00:00:40.165378+00:00",
+  "scan_ts": "2026-12-23T19:26:22.350771+00:00",
   "skipped": false,
   "llm": false,
   "market": "equities",
@@ -12,7 +12,7 @@
     {
       "symbol": "NVDA",
       "candidate": false,
-      "reject_reason": "no_setup"
+      "reject_reason": "regime_blocked"
     },
     {
       "symbol": "TSLA",
@@ -27,12 +27,12 @@
     {
       "symbol": "SMCI",
       "candidate": false,
-      "reject_reason": "no_setup"
+      "reject_reason": "regime_blocked"
     },
     {
       "symbol": "APLD",
       "candidate": false,
-      "reject_reason": "regime_blocked"
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "AMZN",
@@ -64,7 +64,7 @@
     "total_r": -0.271
   },
   "rejections": {
-    "no_setup": 9,
-    "regime_blocked": 1
+    "no_setup": 8,
+    "regime_blocked": 2
   }
 }

@@ -1,4 +1,4 @@
-# Daily report — 2026-12-23T00:01:41+00:00
+# Daily report — 2026-12-23T19:27:23+00:00
 
 Market: **equities** · judge: deterministic · paper only
 
@@ -9,8 +9,8 @@ Market: **equities** · judge: deterministic · paper only
 - 0 open · 77 closed · win rate 22% · total -0.27R
 
 ## Rejections by reason (all-time)
-- no_setup: 1427
-- regime_blocked: 370
+- no_setup: 1435
+- regime_blocked: 372
 - judge_skip: 207
 - levels_rejected_wide_stop: 84
 - conflicting_setups: 6
