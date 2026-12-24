@@ -1,4 +1,4 @@
-# Daily report — 2026-12-24T19:22:38+00:00
+# Daily report — 2026-12-24T23:50:40+00:00
 
 Market: **equities** · judge: deterministic · paper only
 
@@ -11,10 +11,10 @@ Market: **equities** · judge: deterministic · paper only
 - 0 open · 77 closed · win rate 22% · total -0.27R
 
 ## Rejections by reason (all-time)
-- no_setup: 1449
+- no_setup: 1455
 - regime_blocked: 374
-- judge_skip: 210
-- levels_rejected_wide_stop: 85
+- judge_skip: 213
+- levels_rejected_wide_stop: 86
 - conflicting_setups: 6
 
 > Paper only. Live bid/ask via an OANDA practice account is a documented TODO (see ARCHITECTURE.md / PROGRESS.md) — fills here use yfinance mid + assumed spread.
