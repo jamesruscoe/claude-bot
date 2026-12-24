@@ -1,18 +1,58 @@
 {
-  "scan_ts": "2026-12-23T23:54:14.607335+00:00",
+  "scan_ts": "2026-12-24T19:21:37.301718+00:00",
   "skipped": false,
   "llm": false,
   "market": "equities",
   "results": [
     {
       "symbol": "ARM",
-      "candidate": false,
-      "reject_reason": "no_setup"
+      "candidate": true,
+      "score": 50,
+      "direction": "short",
+      "setups": [
+        "ob_retest"
+      ],
+      "regime": "bearish",
+      "price": 187.6,
+      "atr": 13.05611,
+      "entry": 190.624,
+      "entry_low": 185.92,
+      "entry_high": 195.328,
+      "stop_loss": 201.85605,
+      "tp1": 168.1599,
+      "tp2": 156.92785,
+      "rr": 2.0,
+      "take": false,
+      "confidence": "low",
+      "size": "none",
+      "rationale": "skip \u2014 ARM track record is negative (win rate 0%, avg -0.21R over 6 trades)",
+      "decided_by": "deterministic",
+      "pattern": "ob_retest"
     },
     {
       "symbol": "NVDA",
-      "candidate": false,
-      "reject_reason": "regime_blocked"
+      "candidate": true,
+      "score": 50,
+      "direction": "short",
+      "setups": [
+        "ob_retest"
+      ],
+      "regime": "bearish",
+      "price": 140.81,
+      "atr": 8.97178,
+      "entry": 138.1425,
+      "entry_low": 134.57,
+      "entry_high": 141.715,
+      "stop_loss": 146.20089,
+      "tp1": 122.02572,
+      "tp2": 113.96733,
+      "rr": 2.0,
+      "take": false,
+      "confidence": "low",
+      "size": "none",
+      "rationale": "skip \u2014 NVDA track record is negative (win rate 20%, avg -0.04R over 6 trades)",
+      "decided_by": "deterministic",
+      "pattern": "ob_retest"
     },
     {
       "symbol": "TSLA",
@@ -21,18 +61,38 @@
     },
     {
       "symbol": "USOIL",
-      "candidate": false,
-      "reject_reason": "no_setup"
+      "candidate": true,
+      "score": 50,
+      "direction": "short",
+      "setups": [
+        "ob_retest"
+      ],
+      "regime": "bearish",
+      "price": 80.93,
+      "atr": 3.09885,
+      "entry": 83.13,
+      "entry_low": 81.18,
+      "entry_high": 85.08,
+      "stop_loss": 86.62942,
+      "tp1": 76.13116,
+      "tp2": 72.63174,
+      "rr": 2.0,
+      "take": false,
+      "confidence": "low",
+      "size": "none",
+      "rationale": "skip \u2014 USOIL track record is negative (win rate 0%, avg -0.11R over 9 trades)",
+      "decided_by": "deterministic",
+      "pattern": "ob_retest"
     },
     {
       "symbol": "SMCI",
       "candidate": false,
-      "reject_reason": "regime_blocked"
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "APLD",
       "candidate": false,
-      "reject_reason": "no_setup"
+      "reject_reason": "levels_rejected_wide_stop"
     },
     {
       "symbol": "AMZN",
@@ -64,7 +124,8 @@
     "total_r": -0.271
   },
   "rejections": {
-    "no_setup": 8,
-    "regime_blocked": 2
+    "no_setup": 6,
+    "judge_skip": 3,
+    "levels_rejected_wide_stop": 1
   }
 }
