@@ -768,3 +768,4 @@
 2026-12-23 23:55:16,404 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
 2026-12-24 19:22:38,817 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
 2026-12-24 23:50:40,823 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
+2026-12-25 19:10:56,359 [INFO] v2.pipeline: market closed — 2026-12-25 is a market holiday (exchange calendar). Skipping scan.
