@@ -1,4 +1,4 @@
-# Daily report — 2026-12-24T01:39:11+00:00
+# Daily report — 2026-12-25T01:31:36+00:00
 
 Market: **fx** · judge: deterministic · paper only
 
@@ -9,7 +9,7 @@ Market: **fx** · judge: deterministic · paper only
 - 0 open · 2 closed · win rate n/a · total +0.01R
 
 ## Rejections by reason (all-time)
-- no_setup: 876
+- no_setup: 885
 - stale_feed: 99
 - below calibrated FX_MIN_SCORE (50<85): 70
 - regime_blocked: 24
