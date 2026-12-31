@@ -1,5 +1,5 @@
 {
-  "scan_ts": "2026-12-31T00:43:03.442654+00:00",
+  "scan_ts": "2026-12-31T20:22:43.898779+00:00",
   "skipped": false,
   "llm": false,
   "market": "equities",
@@ -7,12 +7,12 @@
     {
       "symbol": "ARM",
       "candidate": false,
-      "reject_reason": "regime_blocked"
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "NVDA",
       "candidate": false,
-      "reject_reason": "regime_blocked"
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "TSLA",
@@ -26,13 +26,35 @@
     },
     {
       "symbol": "SMCI",
-      "candidate": false,
-      "reject_reason": "regime_blocked"
+      "candidate": true,
+      "score": 50,
+      "direction": "short",
+      "setups": [
+        "ob_retest"
+      ],
+      "regime": "bearish",
+      "price": 26.07,
+      "atr": 1.5921,
+      "entry": 26.635,
+      "entry_low": 25.765,
+      "entry_high": 27.505,
+      "stop_loss": 28.30105,
+      "tp1": 23.3029,
+      "tp2": 21.63685,
+      "rr": 2.0,
+      "take": true,
+      "confidence": "low",
+      "size": "quarter",
+      "rationale": "score 50 (ob_retest); R:R 2.0; weak-ish record (44%) \u2014 trim",
+      "decided_by": "deterministic",
+      "pattern": "ob_retest",
+      "opened": true,
+      "pattern_confidence": "provisional (n=47, not yet validated)"
     },
     {
       "symbol": "APLD",
       "candidate": false,
-      "reject_reason": "no_setup"
+      "reject_reason": "regime_blocked"
     },
     {
       "symbol": "AMZN",
@@ -47,7 +69,7 @@
     {
       "symbol": "AMD",
       "candidate": false,
-      "reject_reason": "regime_blocked"
+      "reject_reason": "no_setup"
     },
     {
       "symbol": "COIN",
@@ -58,14 +80,14 @@
         "ob_retest"
       ],
       "regime": "bearish",
-      "price": 96.4,
-      "atr": 6.36212,
+      "price": 93.3,
+      "atr": 6.34124,
       "entry": 96.81505,
       "entry_low": 95.1901,
       "entry_high": 98.44,
-      "stop_loss": 101.62106,
-      "tp1": 87.20303,
-      "tp2": 82.39702,
+      "stop_loss": 101.61062,
+      "tp1": 87.22391,
+      "tp2": 82.42834,
       "rr": 2.0,
       "take": false,
       "confidence": "low",
@@ -75,17 +97,45 @@
       "pattern": "ob_retest"
     }
   ],
-  "opened": [],
+  "opened": [
+    {
+      "id": "9a968ea5-b602-4385-8c62-4274dae0cb07",
+      "signal_id": "6b4173ea-1cf9-451a-a939-82b74df53988",
+      "symbol": "SMCI",
+      "direction": "short",
+      "setups": "[\"ob_retest\"]",
+      "regime": "bearish",
+      "entry_price": 26.635,
+      "stop_loss": 28.30105,
+      "original_sl": 28.30105,
+      "tp1": 23.3029,
+      "tp2": 21.63685,
+      "tp1_hit": 0,
+      "tp1_hit_at": null,
+      "size": "quarter",
+      "size_mult": 0.25,
+      "lots": null,
+      "source": "forward",
+      "pattern": "ob_retest",
+      "opened_at": "2026-12-31T20:22:43.898779+00:00",
+      "closed_at": null,
+      "close_price": null,
+      "outcome": null,
+      "pnl_r": null,
+      "raw_r": null,
+      "journaled": 0
+    }
+  ],
   "closed": [],
   "system_stats": {
     "total_closed": 77,
-    "open": 1,
+    "open": 2,
     "win_rate": 0.21818181818181817,
     "total_r": -0.271
   },
   "rejections": {
-    "regime_blocked": 5,
-    "no_setup": 4,
+    "no_setup": 6,
+    "regime_blocked": 2,
     "judge_skip": 1
   }
 }

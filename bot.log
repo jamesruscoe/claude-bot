@@ -777,3 +777,5 @@
 2026-12-30 01:00:37,437 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
 2026-12-30 20:01:39,373 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
 2026-12-31 00:44:05,504 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
+2026-12-31 20:23:45,516 [INFO] v2.store: trade opened: SMCI short @ 26.6350 (sl 28.3011 tp1 23.3029 tp2 21.6368) size=quarter x0.25
+2026-12-31 20:23:45,678 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
