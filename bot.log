@@ -780,3 +780,4 @@
 2026-12-31 20:23:45,516 [INFO] v2.store: trade opened: SMCI short @ 26.6350 (sl 28.3011 tp1 23.3029 tp2 21.6368) size=quarter x0.25
 2026-12-31 20:23:45,678 [INFO] v2.report: wrote /home/runner/work/claude-bot/claude-bot/state/daily_report.md
 2027-01-01 01:00:29,492 [INFO] v2.pipeline: market closed — 2027-01-01 is a market holiday (exchange calendar). Skipping scan.
+2027-01-01 20:39:14,317 [INFO] v2.pipeline: market closed — 2027-01-01 is a market holiday (exchange calendar). Skipping scan.
